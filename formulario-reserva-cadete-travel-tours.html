@@ -4,9 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <meta name="description" content="Solicite passagens aéreas, hotéis, transfers, tours, apoio para vistos e outros serviços à Cadete Travel & Services, em Beira, Moçambique.">
+  <meta name="description" content="Solicite passagens aéreas, hotéis, transfers, tours, apoio para vistos e outros serviços à SOFALINK TRAVEL & SERVICES, em Beira, Moçambique.">
 
-  <title>Formulário de Reservas | Cadete Travel & Services</title>
+  <title>Formulário de Reservas | SOFALINK TRAVEL & SERVICES</title>
 
   <style>
     :root {
@@ -283,8 +283,8 @@
 <body>
   <header class="hero">
     <div class="plane" aria-hidden="true">✈</div>
-    <div class="brand">CADETE</div>
-    <p class="subbrand">Travel &amp; Services</p>
+    <div class="brand">SOFALINK</div>
+    <p class="subbrand">TRAVEL &amp; SERVICES</p>
     <p class="slogan">O seu destino, a nossa prioridade!</p>
     <p style="margin:8px 0 0;font-size:13px">
       Beira, Sofala — Moçambique
@@ -348,7 +348,7 @@
               <option value="Tours">Tours e passeios turísticos</option>
               <option value="Vistos e apoio documental">Vistos e apoio documental</option>
               <option value="Apoio administrativo e serviços empresariais">Apoio administrativo e serviços empresariais</option>
-              <option value="Eventos">Eventos e ornamentação</option>
+              <option value="Eventos">Eventos</option>
               <option value="Aluguer de viaturas">Aluguer de viaturas</option>
               <option value="Outro serviço">Outro serviço</option>
             </select>
@@ -750,12 +750,12 @@
   </main>
 
   <footer>
-    <strong>Cadete Travel &amp; Services</strong><br>
+    <strong>SOFALINK TRAVEL &amp; SERVICES</strong><br>
     WhatsApp:
     <a href="https://wa.me/258823905132"
        target="_blank" rel="noopener">+258 823 905 132</a><br>
     E-mail:
-    <a href="mailto:cadetetours@gmail.com">cadetetours@gmail.com</a><br>
+    <a href="mailto:sofalink.beira@gmail.com">sofalink.beira@gmail.com</a><br>
     Beira, Sofala — Moçambique
   </footer>
 
@@ -815,12 +815,31 @@
     form.addEventListener('submit', function(event) {
   event.preventDefault();
 
+  // Validar a ordem das datas antes de preparar o pedido.
+  const datePairs = [
+    ['flightDate', 'flightReturn', 'A data de regresso não pode ser anterior à data de ida.'],
+    ['checkIn', 'checkOut', 'A data de saída do hotel deve ser posterior à data de entrada.'],
+    ['carStart', 'carEnd', 'A data de fim do aluguer não pode ser anterior à data de início.']
+  ];
+
+  datePairs.forEach(([startId, endId]) => {
+    const start = document.getElementById(startId);
+    const end = document.getElementById(endId);
+    if (start && end) {
+      end.setCustomValidity(
+        start.value && end.value && end.value < start.value
+          ? 'Verifique a ordem das datas.'
+          : ''
+      );
+    }
+  });
+
   if (!form.reportValidity()) return;
 
   const service = serviceSelect.value;
 
   const lines = [
-    '*PEDIDO — CADETE TRAVEL & SERVICES*',
+    '*PEDIDO — SOFALINK TRAVEL & SERVICES*',
     '',
     '*Nome:* ' + valueOf('name'),
     '*Telefone/WhatsApp do cliente:* ' + valueOf('phone'),
@@ -905,11 +924,11 @@
     encodeURIComponent(message);
 
   const emailSubject =
-    'Pedido — Cadete Travel & Services';
+    'Pedido — SOFALINK TRAVEL & SERVICES';
 
   const emailUrl =
   'https://mail.google.com/mail/?view=cm&fs=1&to=' +
-  encodeURIComponent('cadetetours@gmail.com') +
+  encodeURIComponent('sofalink.beira@gmail.com') +
   '&su=' +
   encodeURIComponent(emailSubject) +
   '&body=' +
