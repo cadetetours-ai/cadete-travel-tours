@@ -211,6 +211,13 @@
   visibility: visible;
   opacity: 1;
 }
+   .header-actions {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  flex-wrap: wrap;
+} 
     .btn-whatsapp,
     .btn-reserva {
       display: inline-block;
@@ -657,7 +664,11 @@
   }
       .logo-image { width: 160px; height: auto; }
       .header-actions { width: 100%; }
-
+       .logo-pequeno {
+       width: 36px;
+       height: 36px;
+       flex-basis: 36px;
+  }
       .btn-whatsapp, .btn-reserva { flex: 1 1 140px; }
       nav { width: 100%; gap: 9px 13px; }
       nav a { font-size: 12px; }
@@ -756,6 +767,14 @@
     padding-top: 150px;
   }
 }
+    /* LOGOTIPO PEQUENO AO LADO DO WHATSAPP */
+.logo-pequeno {
+  display: block;
+  width: 42px;
+  height: 42px;
+  object-fit: contain;
+  flex: 0 0 42px;
+}
   </style>
 </head>
 
@@ -768,10 +787,12 @@
       </a>
 
       <div class="header-actions">
-        <a href="https://wa.me/258823905132?text=Ola%2C%20SOFALINK%20TRAVEL%20%26%20SERVICES!%20Gostaria%20de%20obter%20informacoes."
-           class="btn-whatsapp" target="_blank" rel="noopener noreferrer">
-          Falar connosco no WhatsApp
-        </a>
+  <img src="logo-pequeno.png" alt="SOFALINK" class="logo-pequeno">
+
+  <a href="https://wa.me/258823905132?text=Ola%2C%20SOFALINK%20TRAVEL%20%26%20SERVICES!%20Gostaria%20de%20obter%20informacoes."
+     class="btn-whatsapp" target="_blank" rel="noopener noreferrer">
+    Falar connosco no WhatsApp
+  </a>
         <a href="formulario-reserva-cadete-travel-tours.html" class="btn-reserva">
           Fazer reserva
         </a>
