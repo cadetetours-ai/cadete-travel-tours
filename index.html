@@ -232,7 +232,42 @@
     .contact-box a { color: var(--blue); font-weight: 700; }
     .contact-box a:hover { color: var(--gold); }
 
-    /* RODAPÉ */
+    /* FAIXA SUPERIOR DE CONTACTO */
+    .footer-cta {
+      background: var(--gold);
+      color: var(--navy-dark);
+      padding: 30px 0;
+    }
+    .footer-cta-content {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+    .footer-cta h2 {
+      font-size: 25px;
+      margin-bottom: 7px;
+    }
+    .footer-cta p {
+      font-size: 15px;
+      margin: 0;
+    }
+    .footer-cta-button {
+      display: inline-block;
+      background: var(--navy-dark);
+      color: #fff;
+      padding: 15px 23px;
+      border-radius: 7px;
+      font-weight: 700;
+      text-align: center;
+      text-decoration: none;
+      transition: transform .25s, background .25s;
+    }
+    .footer-cta-button:hover {
+      background: var(--blue);
+      transform: translateY(-2px);
+    }
+
     footer { background: var(--navy-dark); color: #fff; padding: 50px 0 20px; border-top: 4px solid var(--gold); }
     .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 40px; margin-bottom: 35px; }
     footer h3 { color: var(--gold-light); margin-bottom: 15px; }
@@ -240,6 +275,19 @@
     footer ul { list-style: none; }
     footer li { margin-bottom: 8px; }
     .copyright { border-top: 1px solid rgba(255,255,255,.2); padding-top: 20px; text-align: center; color: #bdc8d6; font-size: 13px; }
+
+    /* ORGANIZAÇÃO DO RODAPÉ */
+    .footer-grid { grid-template-columns: 1.5fr 1.2fr 1.3fr 1.2fr; }
+    footer a { color: #d5deea; text-decoration: none; transition: color .2s; }
+    footer a:hover { color: var(--gold-light); text-decoration: underline; }
+
+    /* ADAPTAÇÃO DA FAIXA PARA TELEMÓVEIS */
+    @media (max-width: 850px) {
+      .footer-cta-content { flex-direction: column; text-align: center; }
+      .footer-cta h2 { font-size: 22px; }
+      .footer-cta-button { width: 100%; max-width: 330px; }
+    }
+
 
     /* BOTÕES FLUTUANTES */
     .whatsapp-float, .email-float { position: fixed; right: 22px; width: 56px; height: 56px; border-radius: 50%; color: #fff; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 15px rgba(0,0,0,.25); z-index: 2000; transition: transform .25s; }
@@ -463,16 +511,76 @@
     </section>
   </main>
 
-  <footer>
-    <div class="container">
-      <div class="footer-grid">
-        <div><h3>SOFALINK TRAVEL &amp; SERVICES</h3><p>Reservas &amp; Transfers. Facilitamos as suas viagens em Moçambique.</p><p>O seu destino, a nossa prioridade!</p></div>
-        <div><h3>Serviços</h3><ul><li>Passagens aéreas</li><li>Reservas de Hotéis</li><li>Transfers e Tours</li><li>Aluguer de Viaturas</li><li>Eventos</li><li>Apoio para Vistos</li><li>Apoio Administrativo</li></ul></div>
-        <div><h3>Horário</h3><p>Segunda – Sexta<br>08:00 – 17:00</p><p>Sábado<br>08:00 – 13:00</p><p>Domingo: Encerrado</p></div>
-      </div>
-      <div class="copyright">© <span id="year">2026</span> SOFALINK TRAVEL &amp; SERVICES. Todos os direitos reservados.</div>
+  
+<!-- FAIXA SUPERIOR DE CONTACTO -->
+<section class="footer-cta">
+  <div class="container footer-cta-content">
+    <div>
+      <h2>A sua próxima viagem começa aqui!</h2>
+      <p>Conte com a SOFALINK para organizar a sua próxima experiência.</p>
     </div>
-  </footer>
+    <a href="https://wa.me/258823905132?text=Ola%2C%20SOFALINK%20TRAVEL%20%26%20SERVICES!%20Gostaria%20de%20informacoes%20sobre%20os%20vossos%20servicos."
+       target="_blank" rel="noopener noreferrer" class="footer-cta-button">
+      💬 Fale connosco pelo WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- RODAPÉ PRINCIPAL -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+
+      <div>
+        <h3>SOFALINK TRAVEL &amp; SERVICES</h3>
+        <p>Reservas &amp; Transfers. Facilitamos as suas viagens em Moçambique.</p>
+        <p>O seu destino, a nossa prioridade!</p>
+      </div>
+
+      <div>
+        <h3>Explore os nossos serviços</h3>
+        <ul>
+          <li>Passagens aéreas</li>
+          <li>Reservas de hotéis</li>
+          <li>Transfers e tours</li>
+          <li>Aluguer de viaturas</li>
+          <li>Eventos</li>
+          <li>Vistos e apoio documental</li>
+          <li>Apoio administrativo</li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Contactos</h3>
+        <ul>
+          <li><a href="tel:+258845058349">+258 845 058 349</a></li>
+          <li><a href="tel:+258875058349">+258 875 058 349</a></li>
+          <li><a href="https://wa.me/258823905132" target="_blank" rel="noopener noreferrer">WhatsApp: +258 823 905 132</a></li>
+          <li><a href="mailto:sofalink.beira@gmail.com">sofalink.beira@gmail.com</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Siga-nos</h3>
+        <ul>
+          <li><a href="https://www.facebook.com/profile.php?id=61595249157349" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+          <li><a href="https://www.instagram.com/cadetetravelandtours/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        </ul>
+
+        <h3>Horário de atendimento</h3>
+        <p>Segunda – Sexta: 08:00 – 17:00</p>
+        <p>Sábado: 08:00 – 13:00</p>
+        <p>Domingo: Encerrado</p>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © <span id="year">2026</span> SOFALINK TRAVEL &amp; SERVICES.
+      Todos os direitos reservados.
+    </div>
+  </div>
+</footer>
 
   <a class="whatsapp-float" href="https://wa.me/258823905132?text=Ola%2C%20SOFALINK%20TRAVEL%20%26%20SERVICES!%20Gostaria%20de%20fazer%20uma%20reserva%20e%20obter%20informacoes%20sobre%20os%20vossos%20servicos." target="_blank" rel="noopener noreferrer" aria-label="Falar com a SOFALINK TRAVEL & SERVICES pelo WhatsApp" title="Falar pelo WhatsApp">💬</a>
   <a class="email-float" href="mailto:sofalink.beira@gmail.com" aria-label="Enviar email para SOFALINK TRAVEL & SERVICES" title="Enviar email">✉️</a>
