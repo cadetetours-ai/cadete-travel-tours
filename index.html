@@ -122,10 +122,14 @@
     /* BANNER: MAIS ESPAÇO DEPOIS DO CABEÇALHO, ALTURA RESPONSIVA E IMAGEM REENQUADRADA */
     .hero-wrap { width: 100%; padding: 18px 0 16px; background: linear-gradient(180deg, #edf7fc 0%, #ffffff 100%); }
     .hero {
-      width: 96%; max-width: 1500px; height: clamp(245px, 27vw, 365px);
+      width: 96%; max-width: 1500px;
+      /* Mais altura no computador para revelar a parte inferior do banner. */
+      height: clamp(300px, 30vw, 430px);
       margin: 0 auto; border-radius: 12px; overflow: hidden;
-      background-image: linear-gradient(rgba(6,30,52,.025), rgba(6,30,52,.025)), url("banner-sofalink.png.jpeg");
-      background-size: cover; background-position: center 43%; background-repeat: no-repeat;
+      background-image: linear-gradient(rgba(6,30,52,.015), rgba(6,30,52,.015)), url("banner-sofalink.png.jpeg");
+      background-size: cover;
+      /* Enquadramento ligeiramente mais baixo para mostrar avião e contactos. */
+      background-position: center 62%; background-repeat: no-repeat;
       border-bottom: 4px solid var(--gold); box-shadow: 0 8px 24px rgba(16,43,78,.12);
     }
 
