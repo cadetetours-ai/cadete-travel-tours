@@ -292,6 +292,7 @@
   </header>
 
   <main>
+    <p><a href="./">← Voltar ao início</a></p>
     <section class="card">
       <h1>Formulário de Reservas e Serviços</h1>
 
@@ -731,9 +732,7 @@
 
   <a id="emailContinue"
    class="status-email"
-   href="#"
-   target="_blank"
-   rel="noopener">
+   href="#">
   📧 Enviar pedido por e-mail
 </a>
 
@@ -753,7 +752,7 @@
     <strong>SOFALINK TRAVEL &amp; SERVICES</strong><br>
     WhatsApp:
     <a href="https://wa.me/258823905132"
-       target="_blank" rel="noopener">+258 823 905 132</a><br>
+       target="_blank" rel="noopener">+258 82 390 5132</a><br>
     E-mail:
     <a href="mailto:sofalink.beira@gmail.com">sofalink.beira@gmail.com</a><br>
     Beira, Sofala — Moçambique
@@ -775,7 +774,8 @@
           field.required = active && field.dataset.required === 'true';
 
           if (!active) {
-            field.value = '';
+            if (field.tagName === 'SELECT') field.selectedIndex = 0;
+            else field.value = '';
           }
         });
       });
@@ -827,7 +827,7 @@
     const end = document.getElementById(endId);
     if (start && end) {
       end.setCustomValidity(
-        start.value && end.value && end.value < start.value
+        start.value && end.value && (startId === 'checkIn' ? end.value <= start.value : end.value < start.value)
           ? 'Verifique a ordem das datas.'
           : ''
       );
@@ -927,9 +927,7 @@
     'Pedido — SOFALINK TRAVEL & SERVICES';
 
   const emailUrl =
-  'https://mail.google.com/mail/?view=cm&fs=1&to=' +
-  encodeURIComponent('sofalink.beira@gmail.com') +
-  '&su=' +
+  'mailto:sofalink.beira@gmail.com?subject=' +
   encodeURIComponent(emailSubject) +
   '&body=' +
   encodeURIComponent(message);
@@ -965,6 +963,19 @@
   });
 
 });
+
+function limparAvisos() {
+  ['flightReturn', 'checkOut', 'carEnd'].forEach(id =>
+    document.getElementById(id).setCustomValidity(''));
+  document.getElementById('submissionStatus').hidden = true;
+}
+form.addEventListener('input', limparAvisos);
+form.addEventListener('change', limparAvisos);
+
+// Impedir datas passadas
+const d = new Date();
+const hoje = new Date(d - d.getTimezoneOffset() * 60000).toISOString().slice(0, 10);
+form.querySelectorAll('input[type="date"]').forEach(campo => campo.min = hoje);
 
 updateServiceFields();
 </script>
