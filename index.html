@@ -211,8 +211,12 @@ nav a {
 }
 
 nav a:hover {
-  color: #fff;
+  text-decoration: underline;
 }
+.brand-name { font-size: 30px; font-weight: 800; color: var(--navy-dark); letter-spacing: 1px; }
+.brand-subtitle { font-size: 13px; font-weight: 700; color: var(--navy-dark); letter-spacing: 2px; }
+.brand-descriptor { font-size: 10px; color: var(--navy-dark); letter-spacing: 1.5px; }
+
 /* BANNER */
 .hero-wrap { width: 100%; padding: 18px 0 16px; background: linear-gradient(180deg, #edf7fc 0%, #ffffff 100%); }
 .hero {
@@ -471,6 +475,15 @@ nav a {
   .footer-grid { gap: 27px; }
 }
 
+@media (max-width: 768px) {
+  .email-text { display: none; }
+  .email-float { min-width: 50px; padding: 0; }
+}
+@media (max-width: 550px) {
+  header { position: static; }
+  html { scroll-padding-top: 10px; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
@@ -482,7 +495,7 @@ nav a {
 <header>
   <div class="container header-content">
 
-    <a href="https://wa.me/258823905132?text=Ola%2C%20SOFALINK%20TRAVEL%20%26%20SERVICES!%20Gostaria%20de%20obter%20informacoes." class="btn-whatsapp" target="_blank" rel="noopener noreferrer">
+    <a href="https://wa.me/258823905132?text=Ol%C3%A1%2C%20SOFALINK%20TRAVEL%20%26%20SERVICES!%20Gostaria%20de%20obter%20informa%C3%A7%C3%B5es." class="btn-whatsapp" target="_blank" rel="noopener noreferrer">
       Falar connosco no WhatsApp
     </a>
 
@@ -544,7 +557,7 @@ nav a {
           <div class="card-icon" aria-hidden="true">✈️</div>
           <h3>Viagens, Hotéis e Transfers</h3>
           <p>Apoio na organização de viagens, pedidos de passagens aéreas, reservas de hotéis, transfers e tours em Moçambique.</p>
-          <a class="btn btn-primary service-button" href="https://wa.me/258823905132?text=Ola%2C%20SOFALINK%20TRAVEL%20%26%20SERVICES!%20Gostaria%20de%20informacoes%20sobre%20viagens%2C%20hoteis%20ou%20transfers." target="_blank" rel="noopener noreferrer">💬 Consultar serviços</a>
+          <a class="btn btn-primary service-button" href="https://wa.me/258823905132?text=Ol%C3%A1%2C%20SOFALINK%20TRAVEL%20%26%20SERVICES!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20viagens%2C%20hot%C3%A9is%20ou%20transfers." target="_blank" rel="noopener noreferrer">💬 Consultar serviços</a>
           <a class="btn service-button" style="background:#d6a52d;color:#06324f;margin-top:10px;" href="agencia-viagens-beira.html">Conhecer a agência de viagens</a>
         </div>
 
@@ -552,21 +565,21 @@ nav a {
           <div class="card-icon" aria-hidden="true">🛂</div>
           <h3>Vistos e Apoio Documental</h3>
           <p>Orientação na preparação de documentos e informação sobre os procedimentos para pedidos de visto, conforme o destino e o objetivo da viagem.</p>
-          <a class="btn btn-primary service-button" href="https://wa.me/258823905132?text=Ola%2C%20SOFALINK%20TRAVEL%20%26%20SERVICES!%20Gostaria%20de%20solicitar%20apoio%20para%20visto%20ou%20documentacao." target="_blank" rel="noopener noreferrer">💬 Pedir apoio documental</a>
+          <a class="btn btn-primary service-button" href="https://wa.me/258823905132?text=Ol%C3%A1%2C%20SOFALINK%20TRAVEL%20%26%20SERVICES!%20Gostaria%20de%20solicitar%20apoio%20para%20visto%20ou%20documenta%C3%A7%C3%A3o." target="_blank" rel="noopener noreferrer">💬 Pedir apoio documental</a>
         </div>
 
         <div class="card">
           <div class="card-icon" aria-hidden="true">📊</div>
           <h3>Apoio Administrativo e Serviços Empresariais</h3>
           <p>Apoio administrativo, organização de documentos, elaboração de mapas em Excel, controlo de caixa e stock e outros serviços de suporte a pequenos negócios.</p>
-          <a class="btn btn-primary service-button" href="https://wa.me/258823905132?text=Ola%2C%20SOFALINK%20TRAVEL%20%26%20SERVICES!%20Gostaria%20de%20informacoes%20sobre%20apoio%20administrativo%20e%20servicos%20empresariais." target="_blank" rel="noopener noreferrer">💬 Consultar serviços empresariais</a>
+          <a class="btn btn-primary service-button" href="https://wa.me/258823905132?text=Ol%C3%A1%2C%20SOFALINK%20TRAVEL%20%26%20SERVICES!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20apoio%20administrativo%20e%20servi%C3%A7os%20empresariais." target="_blank" rel="noopener noreferrer">💬 Consultar serviços empresariais</a>
         </div>
 
         <div class="card">
           <div class="card-icon" aria-hidden="true">🎉</div>
           <h3>Eventos e Aluguer de Viaturas</h3>
           <p>Apoio na organização e ornamentação de casamentos, reuniões e outros eventos, bem como pedidos de orçamento para aluguer de viaturas.</p>
-          <a class="btn btn-primary service-button" href="https://wa.me/258823905132?text=Ola%2C%20SOFALINK%20TRAVEL%20%26%20SERVICES!%20Gostaria%20de%20informacoes%20sobre%20eventos%20ou%20aluguer%20de%20viaturas." target="_blank" rel="noopener noreferrer">💬 Pedir informações</a>
+          <a class="btn btn-primary service-button" href="https://wa.me/258823905132?text=Ol%C3%A1%2C%20SOFALINK%20TRAVEL%20%26%20SERVICES!%20Gostaria%20de%20informa%C3%A7%C3%B5es%20sobre%20eventos%20ou%20aluguer%20de%20viaturas." target="_blank" rel="noopener noreferrer">💬 Pedir informações</a>
         </div>
       </div>
     </div>
@@ -612,19 +625,19 @@ nav a {
       <div class="transfer-list">
         <div class="transfer-item">
           <div><strong>✈️ Aeroporto → Hotel</strong><div class="transfer-description">Transfer privado com motorista.</div></div>
-          <a class="btn btn-primary transfer-button" href="https://wa.me/258823905132?text=Ola%20SOFALINK%20TRAVEL%20%26%20SERVICES%2C%20gostaria%20de%20solicitar%20um%20orcamento%20para%20um%20transfer%20do%20Aeroporto%20para%20o%20Hotel." target="_blank" rel="noopener noreferrer">💬 Solicitar preço</a>
+          <a class="btn btn-primary transfer-button" href="https://wa.me/258823905132?text=Ol%C3%A1%20SOFALINK%20TRAVEL%20%26%20SERVICES%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20um%20transfer%20do%20Aeroporto%20para%20o%20Hotel." target="_blank" rel="noopener noreferrer">💬 Solicitar preço</a>
         </div>
         <div class="transfer-item">
           <div><strong>🏨 Hotel → Aeroporto</strong><div class="transfer-description">Transporte programado para o seu voo.</div></div>
-          <a class="btn btn-primary transfer-button" href="https://wa.me/258823905132?text=Ola%20SOFALINK%20TRAVEL%20%26%20SERVICES%2C%20gostaria%20de%20solicitar%20um%20orcamento%20para%20um%20transfer%20do%20Hotel%20para%20o%20Aeroporto." target="_blank" rel="noopener noreferrer">💬 Solicitar preço</a>
+          <a class="btn btn-primary transfer-button" href="https://wa.me/258823905132?text=Ol%C3%A1%20SOFALINK%20TRAVEL%20%26%20SERVICES%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20um%20transfer%20do%20Hotel%20para%20o%20Aeroporto." target="_blank" rel="noopener noreferrer">💬 Solicitar preço</a>
         </div>
         <div class="transfer-item">
           <div><strong>💼 Transfer Empresarial</strong><div class="transfer-description">Transporte para reuniões e compromissos.</div></div>
-          <a class="btn btn-primary transfer-button" href="https://wa.me/258823905132?text=Ola%20SOFALINK%20TRAVEL%20%26%20SERVICES%2C%20gostaria%20de%20solicitar%20um%20orcamento%20para%20um%20Transfer%20Empresarial." target="_blank" rel="noopener noreferrer">💬 Solicitar preço</a>
+          <a class="btn btn-primary transfer-button" href="https://wa.me/258823905132?text=Ol%C3%A1%20SOFALINK%20TRAVEL%20%26%20SERVICES%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20um%20Transfer%20Empresarial." target="_blank" rel="noopener noreferrer">💬 Solicitar preço</a>
         </div>
         <div class="transfer-item">
           <div><strong>🚐 Transfer Personalizado</strong><div class="transfer-description">Serviço adaptado ao seu itinerário.</div></div>
-          <a class="btn btn-primary transfer-button" href="https://wa.me/258823905132?text=Ola%20SOFALINK%20TRAVEL%20%26%20SERVICES%2C%20gostaria%20de%20solicitar%20um%20orcamento%20para%20um%20Transfer%20Personalizado." target="_blank" rel="noopener noreferrer">💬 Solicitar preço</a>
+          <a class="btn btn-primary transfer-button" href="https://wa.me/258823905132?text=Ol%C3%A1%20SOFALINK%20TRAVEL%20%26%20SERVICES%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20para%20um%20Transfer%20Personalizado." target="_blank" rel="noopener noreferrer">💬 Solicitar preço</a>
         </div>
       </div>
     </div>
@@ -638,8 +651,8 @@ nav a {
       </div>
       <div class="contact-content">
         <div class="contact-info">
-          <div class="contact-box"><h3>📞 Telefone</h3><p><a href="tel:+258845058349">+258 845 058 349</a><br><a href="tel:+258875058349">+258 875 058 349</a></p></div>
-          <div class="contact-box"><h3>💬 WhatsApp</h3><p><a href="https://wa.me/258823905132?text=Ola%20SOFALINK%20TRAVEL%20%26%20SERVICES%2C%20gostaria%20de%20obter%20mais%20informacoes%20sobre%20os%20servicos." target="_blank" rel="noopener noreferrer">+258 823 905 132</a></p></div>
+          <div class="contact-box"><h3>📞 Telefone</h3><p><a href="tel:+258845058349">+258 84 505 8349</a><br><a href="tel:+258875058349">+258 87 505 8349</a></p></div>
+          <div class="contact-box"><h3>💬 WhatsApp</h3><p><a href="https://wa.me/258823905132?text=Ol%C3%A1%20SOFALINK%20TRAVEL%20%26%20SERVICES%2C%20gostaria%20de%20obter%20mais%20informa%C3%A7%C3%B5es%20sobre%20os%20servi%C3%A7os." target="_blank" rel="noopener noreferrer">+258 82 390 5132</a></p></div>
           <div class="contact-box"><h3>✉️ Email</h3><p><a href="mailto:sofalink.beira@gmail.com">sofalink.beira@gmail.com</a></p></div>
           <div class="contact-box"><h3>📘 Facebook</h3><p><a href="https://www.facebook.com/profile.php?id=61595249157349" target="_blank" rel="noopener noreferrer">Visite a nossa página</a></p></div>
           <div class="contact-box"><h3>📸 Instagram</h3><p><a href="https://www.instagram.com/cadetetravelandtours/" target="_blank" rel="noopener noreferrer">Visite o nosso Instagram</a></p></div>
@@ -676,8 +689,9 @@ nav a {
       <div>
         <h3>Contactos</h3>
         <ul>
-          <li><a href="tel:+258845058349">+258 845 058 349</a></li>
-          <li><a href="tel:+258875058349">+258 875 058 349</a></li>
+          <li><a href="tel:+258845058349">+258 84 505 8349</a></li>
+          <li><a href="tel:+258875058349">+258 87 505 8349</a></li>
+          <li><a href="https://wa.me/258823905132">WhatsApp: +258 82 390 5132</a></li>
           <li><a href="mailto:sofalink.beira@gmail.com">✉️ Envie-nos um email</a></li>
         </ul>
       </div>
@@ -706,12 +720,10 @@ nav a {
 
 
 <!-- BOTÃO FLUTUANTE DE EMAIL -->
-<a href="https://mail.google.com/mail/?view=cm&fs=1&to=sofalink.beira@gmail.com"
+<a href="mailto:sofalink.beira@gmail.com"
    class="email-float"
-   target="_blank"
-   rel="noopener noreferrer"
    aria-label="Envie-nos um email">
-  ✉️ Envie-nos email
+  ✉️ <span class="email-text">Envie-nos email</span>
 </a>
 
 
