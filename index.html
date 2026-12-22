@@ -731,5 +731,18 @@ nav a {
   document.getElementById("year").textContent = new Date().getFullYear();
 </script>
 
+<script>
+// No computador abre o Gmail; no telemóvel usa a aplicação de email
+document.addEventListener('click', function (e) {
+  const a = e.target.closest('a[href^="mailto:"]');
+  if (!a || /Android|iPhone|iPad|iPod/i.test(navigator.userAgent)) return;
+  e.preventDefault();
+  const u = new URL(a.href);
+  const p = new URLSearchParams(u.search);
+  window.open('https://mail.google.com/mail/?view=cm&fs=1&to=' + encodeURIComponent(u.pathname) +
+    '&su=' + encodeURIComponent(p.get('subject') || '') +
+    '&body=' + encodeURIComponent(p.get('body') || ''), '_blank', 'noopener');
+});
+</script>
 </body>
 </html>
